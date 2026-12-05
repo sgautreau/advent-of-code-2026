@@ -60,12 +60,11 @@ class AdventDayTwoSolver : AdventDaySolver<String, Int, String, Int> {
   }
 
   companion object {
-    const val PART_1_TEST_INPUT_1 = "roygbv"
-    const val PART_1_EXPECTED_TEST_OUTPUT_1 = 11
-    const val PART_1_TEST_INPUT_2 = "vbgyor"
-    const val PART_1_EXPECTED_TEST_OUTPUT_2 = 30
-    const val PART_1_TEST_INPUT_3 = "vvvvvv"
-    const val PART_1_EXPECTED_TEST_OUTPUT_3 = 35
+    val TESTS_1 = listOf(
+      "roygbv" to 11,
+      "vbgyor" to 30,
+      "vvvvvv" to 35
+    )
     const val PUZZLE_INPUT =
       "brrgoooogrovgvrovoobovrrorogbbvbovrvvoobgvobrvorgbvorgbvooorrbbvbboorvrbrbbgoogorvogrgvvobvbovogvrogooobbgoggroorrobrvobvbborbboovobvgvgvobovrrovvgggrorobvrggorgoggrrovobgrborrorggrgvoborrbggvorgvgooobooogbrrgvvvgbovvbgrgobrvvogbrvvoggvgogbogbogvbrvorbvorvoobobvgobvgbvrgorbobrogggrgogovrobbrgrgrgogbgogvovbvboorgbvgbvvbogvrgggvorvoggvbrrrrgbvbgbboobborbovgogvoobgbgrborgooogvvrrbvovobbvgvgvbovovgbrvbggvrogrovvbgbvbgobobbrbrorrbobvbbgorogggoggggovrbbobvvrvvbbrogobgvrvrbrvgvvggoorrbbogbvrrrbbogrggoborgrobvoobbgvbgbgogvvbvbvbvrrvorbrbbbggvgbggggbvobobogrvvbrgrobvvgoggbbvrgbbrogrooobvoogoovbvovbvobovbgoobvogvovborvrvrorgooorbogggoooggogbrvvgovrbbvborovbbvrrbvvgoggrgvoggbrbobgoggorgbgvgggooovooroorobgooggbobogvoooggogorggorgovgovgoboooggbgoggbgogobrggrovgbrovrgvovvvorogoobgovbrvvogbvbrgborooogrbbovgrbborvorgvgbbooogrvgborvbgvvvrrboorggoggrorogbvroggobovvgbgvvbgrvrobovvrggbovvvrobboogovvgbgogvgbbgobbbbgbg"
   }

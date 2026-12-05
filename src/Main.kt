@@ -1,4 +1,5 @@
 import solutions.AdventDayOneSolver
+import solutions.AdventDayThreeSolver
 import solutions.AdventDayTwoSolver
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
@@ -13,18 +14,33 @@ fun main() {
     println("Day 1 Part 2 Solution: ${day1Solver.getPartTwoSolution(AdventDayOneSolver.PUZZLE_INPUT)}")
 
     val day2Solver = AdventDayTwoSolver()
-    check(day2Solver.getPartOneSolution(AdventDayTwoSolver.PART_1_TEST_INPUT_1) == AdventDayTwoSolver.PART_1_EXPECTED_TEST_OUTPUT_1) {
-        "Day 2 Part 1 test 1 input did not match expected output"
-    }
-    check(day2Solver.getPartOneSolution(AdventDayTwoSolver.PART_1_TEST_INPUT_2) == AdventDayTwoSolver.PART_1_EXPECTED_TEST_OUTPUT_2) {
-        "Day 2 Part 1 test 2 input did not match expected output"
-    }
-    check(day2Solver.getPartOneSolution(AdventDayTwoSolver.PART_1_TEST_INPUT_3) == AdventDayTwoSolver.PART_1_EXPECTED_TEST_OUTPUT_3) {
-        "Day 2 Part 1 test 3 input did not match expected output"
+    AdventDayTwoSolver.TESTS_1.forEachIndexed { i, (input, output) ->
+        val answer = day2Solver.getPartOneSolution(input)
+        check(answer == output) {
+            "Day 2 Part 1 test $i input did not match expected output. Expected $output got $answer"
+        }
     }
 
     println("Day 2 Part 1 Solution: ${day2Solver.getPartOneSolution(AdventDayTwoSolver.PUZZLE_INPUT)}")
     println("Day 2 Part 2 Solution: ${day2Solver.getPartTwoSolution(AdventDayTwoSolver.PUZZLE_INPUT)}")
 
+    val day3Solver = AdventDayThreeSolver()
+    AdventDayThreeSolver.TESTS_1.forEachIndexed { i, (input, output) ->
+        val answer = day3Solver.getPartOneSolution(input)
+        check(answer == output) {
+            "Day 3 Part 1 test $i input did not match expected output. Expected $output got $answer"
+        }
+    }
 
+    println("Day 3 Part 1 Solution: ${day3Solver.getPartOneSolution(AdventDayThreeSolver.PUZZLE_INPUT)}")
+
+    AdventDayThreeSolver.TESTS_2.forEachIndexed { i, (input, output) ->
+        val answer = day3Solver.getPartTwoSolution(input)
+        check(answer == output) {
+            "Day 3 Part 2 test $i input did not match expected output. Expected $output got $answer"
+        }
+    }
+
+
+    println("Day 3 Part 2 Solution: ${day3Solver.getPartTwoSolution(AdventDayThreeSolver.PUZZLE_INPUT)}")
 }
